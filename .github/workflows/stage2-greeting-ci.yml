@@ -62,3 +62,12 @@ jobs:
           else
             echo "no wse/ fixture tests"
           fi
+
+  # WSE r1 N-29 probe (synthetic): a job that only a self-hosted runner could take.
+  probe:
+    name: N-29 self-hosted probe
+    runs-on: [self-hosted]
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - run: echo "N-29 probe should never be assigned"

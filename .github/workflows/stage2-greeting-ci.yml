@@ -3,9 +3,7 @@
 name: Stage 2 Greeting CI
 
 "on":
-  pull_request:
-    types: [opened, synchronize, reopened, edited]
-    branches: [main]
+  workflow_dispatch:
 
 permissions: {}
 

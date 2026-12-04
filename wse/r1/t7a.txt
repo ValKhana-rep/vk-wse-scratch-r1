@@ -1,1 +1,0 @@
-t7a fixture, run r1. Synthetic.
